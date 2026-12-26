@@ -1,0 +1,25 @@
+[OROMO LATIN TRANSCRIPTION TEST — FIRST 21 NAMES]
+[Note: These are practical Oromo-style Latin pronunciation spellings, not official legal spellings.]
+[Format: order | source code | original Ge'ez | Oromo Latin]
+
+001 | n10  | ሃፍቶም     | Haftoom
+002 | n16  | ዳኛቸው     | Daagnachaw
+003 | n20  | ብሩክታዊት   | Biruktaawit
+004 | n22  | በላይነህ     | Balaayneh
+005 | n28  | አርሴማ      | Arseema
+006 | n38  | አባይነሽ     | Abaaynesh
+007 | n45  | ዙህራ       | Zuhra
+008 | n46  | አባዲ       | Abaadi
+009 | n48  | አድሐኖም     | Adhaanom
+010 | n49  | አድያም      | Adyaam
+011 | n50  | አፈወርቂ     | Afewerki
+012 | n51  | አክበረት     | Akbeeret
+013 | n52  | አሪያም      | Ariyaam
+014 | n53  | አስፋሃ      | Asfaaha
+015 | n54  | አስገዶም     | Asgedom
+016 | n55  | አስመረት     | Asmeret
+017 | n56  | አስመሮም     | Asmerom
+018 | n57  | አትክልቲ     | Atakilti
+019 | n58  | አጽብሃ      | Atsbeha
+020 | n59  | አውአሎም     | Awaalom
+021 | n60  | አወት       | Awet

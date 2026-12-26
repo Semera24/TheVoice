@@ -1,0 +1,17 @@
+part,overall_part,category,count,language,script_file,source
+1,25,a,100,am,part-25-amounts-a-001-100-amharic.txt,data/source/amounts.csv
+1,25,a,100,or,part-25-amounts-a-001-100-oromo.txt,data/source/amounts.csv
+1,25,a,100,so,part-25-amounts-a-001-100-somali.txt,data/source/amounts.csv
+2,26,c,99,am,part-26-amounts-c-001-099-amharic.txt,data/source/amounts.csv
+2,26,c,99,or,part-26-amounts-c-001-099-oromo.txt,data/source/amounts.csv
+2,26,c,99,so,part-26-amounts-c-001-099-somali.txt,data/source/amounts.csv
+3,27,h,60,am,part-27-amounts-h-001-060-amharic.txt,data/source/amounts.csv
+3,27,h,60,or,part-27-amounts-h-001-060-oromo.txt,data/source/amounts.csv
+3,27,h,60,so,part-27-amounts-h-001-060-somali.txt,data/source/amounts.csv
+4,28,k,60,am,part-28-amounts-k-001-060-amharic.txt,data/source/amounts.csv
+4,28,k,60,or,part-28-amounts-k-001-060-oromo.txt,data/source/amounts.csv
+4,28,k,60,so,part-28-amounts-k-001-060-somali.txt,data/source/amounts.csv
+5,29,p,100,am,part-29-amounts-p-001-100-amharic.txt,data/source/amounts.csv
+5,29,p,100,or,part-29-amounts-p-001-100-oromo.txt,data/source/amounts.csv
+5,29,p,100,so,part-29-amounts-p-001-100-somali.txt,data/source/amounts.csv
+
